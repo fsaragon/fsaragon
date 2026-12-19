@@ -1,6 +1,6 @@
 # Hi, I'm Francine :wave:
 
-### <picture><source media="(prefers-color-scheme: dark)" srcset="https://brand.fsu.edu/sites/g/files/upcbnu4656/files/brand/fsu-wordmark/FSU_wordmark_1CLR_GLD_RGB.svg"><img src="https://brand.fsu.edu/sites/g/files/upcbnu4656/files/brand/fsu-wordmark/FSU_wordmark_2CLR_GAR_RGB.svg" width="48" align="middle" alt=""></picture>&nbsp;IT student at Florida State University
+### IT student at Florida State University
 
 I'm interested in IT support and system administration. Through hands-on labs, I'm learning how systems work and building my troubleshooting skills.
 
